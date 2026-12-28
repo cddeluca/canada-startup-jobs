@@ -2,7 +2,7 @@
 
 **Engineering jobs in Canada at startups that just raised money.** Updated every day.
 
-451 open roles at 131 companies. 139 of them are at 24 companies that raised in the last 90 days.
+451 open roles at 131 companies. 134 of them are at 23 companies that raised in the last 90 days.
 
 Toronto 199 · Remote (Canada) 99 · Montreal 62 · Vancouver 26 · Ottawa 22 · Waterloo Region 11
 
@@ -150,16 +150,16 @@ Most job lists tell you who's hiring. This one also tells you **who just raised*
 | **[Tiny Health](https://jobs.nonlinearproject.com/companies/tiny-health?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs)** | Series B · $33M, Sep 2026 | [AI Engineer](https://jobs.nonlinearproject.com/jobs/5de3b59a-ff4d-4591-806c-ca5d668f586f?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Canada | — |
 | ↳ |  | [Microbiome Data Scientist](https://jobs.nonlinearproject.com/jobs/0d0ec082-4e7d-42f8-9c60-f77e8f7fee73?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Canada | — |
 | ↳ |  | [Microbiome Data Scientist (Full-time Contractor)](https://jobs.nonlinearproject.com/jobs/7c7ce8e4-9053-4b4d-a3e6-64e8bc19a1cc?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Canada | — |
-| **[Kairos Power](https://jobs.nonlinearproject.com/companies/kairos-power?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs)** | Strategic, Sep 2026 | [IT Security Analyst](https://jobs.nonlinearproject.com/jobs/cd7b89c3-7f03-4437-b6f5-327cc077f0a5?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Remote (Canada) | — |
-| ↳ |  | [Platform Automation and Infrastructure Engineer](https://jobs.nonlinearproject.com/jobs/796f554a-f6c5-45e4-9b47-1230d34b9f87?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Remote (Canada) | — |
-| ↳ |  | [Senior Engineer, Platform Security and Reliability](https://jobs.nonlinearproject.com/jobs/b31b0a51-1efe-4bfd-912c-f8917999ad3d?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Remote (Canada) | — |
-| ↳ |  | [Senior Engineer, Scientific Software and Developer Platform, Modeling and Simulation](https://jobs.nonlinearproject.com/jobs/42a272d7-8d1a-44d4-a717-69b9b141715e?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Remote (Canada) | — |
-| ↳ |  | [Software Engineer, Modeling and Simulation](https://jobs.nonlinearproject.com/jobs/c80ae8a3-8ec5-453c-9782-12b8abe03fd3?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Remote (Canada) | — |
 
 ## Also hiring engineers in Canada
 
 | Company | Raise | Role | Location | Salary |
 | --- | --- | --- | --- | --- |
+| **[Kairos Power](https://jobs.nonlinearproject.com/companies/kairos-power?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs)** | Strategic, Sep 2026 | [IT Security Analyst](https://jobs.nonlinearproject.com/jobs/cd7b89c3-7f03-4437-b6f5-327cc077f0a5?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Remote (Canada) | — |
+| ↳ |  | [Platform Automation and Infrastructure Engineer](https://jobs.nonlinearproject.com/jobs/796f554a-f6c5-45e4-9b47-1230d34b9f87?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Remote (Canada) | — |
+| ↳ |  | [Senior Engineer, Platform Security and Reliability](https://jobs.nonlinearproject.com/jobs/b31b0a51-1efe-4bfd-912c-f8917999ad3d?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Remote (Canada) | — |
+| ↳ |  | [Senior Engineer, Scientific Software and Developer Platform, Modeling and Simulation](https://jobs.nonlinearproject.com/jobs/42a272d7-8d1a-44d4-a717-69b9b141715e?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Remote (Canada) | — |
+| ↳ |  | [Software Engineer, Modeling and Simulation](https://jobs.nonlinearproject.com/jobs/c80ae8a3-8ec5-453c-9782-12b8abe03fd3?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Remote (Canada) | — |
 | **[Ema](https://jobs.nonlinearproject.com/companies/ema?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs)** | Series B · $77M, Sep 2026 | [Software Engineer, Full-Stack](https://jobs.nonlinearproject.com/jobs/64440e5b-c882-48ce-b15c-30b8857e1eee?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Vancouver | — |
 | ↳ |  | [Software Engineer, Machine Learning](https://jobs.nonlinearproject.com/jobs/29ada164-64c7-4ddf-ac74-b7030d1fd808?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Vancouver | — |
 | **[Thri5](https://jobs.nonlinearproject.com/companies/thri5?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs)** | Seed, Sep 2026 | [Senior Software Engineer](https://jobs.nonlinearproject.com/jobs/43fbd987-cad0-4483-bc94-8c716a0dea88?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Toronto | — |
