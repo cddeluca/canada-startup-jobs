@@ -2,15 +2,15 @@
 
 **Engineering jobs in Canada at startups that just raised money.** Updated every day.
 
-446 open roles at 129 companies. 134 of them are at 23 companies that raised in the last 90 days.
+451 open roles at 131 companies. 131 of them are at 22 companies that raised in the last 90 days.
 
-Toronto 194 · Remote (Canada) 99 · Montreal 61 · Vancouver 26 · Ottawa 22 · Waterloo Region 10
+Toronto 199 · Remote (Canada) 99 · Montreal 62 · Vancouver 26 · Ottawa 22 · Waterloo Region 11
 
 Most job lists tell you who's hiring. This one also tells you **who just raised**: the round, the amount and when. A fresh round usually means runway, budget for new hires and a team that's about to grow.
 
 > **Want roles picked for you?** Tell us what you're looking for and we'll send you matching roles from new funding rounds, reviewed by a person. [Get matched →](https://jobs.nonlinearproject.com/?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs#match)
 
-*Last updated December 28, 2026. Roles come from each company's own careers page and are checked daily. Closed roles drop off automatically.*
+*Last updated December 27, 2026. Roles come from each company's own careers page and are checked daily. Closed roles drop off automatically.*
 
 ## Raised in the last 90 days
 
@@ -147,14 +147,14 @@ Most job lists tell you who's hiring. This one also tells you **who just raised*
 | ↳ |  | [Staff Engineer, PCIe Silicon Enablement](https://jobs.nonlinearproject.com/jobs/1466f0b3-77b9-4d60-a8c4-be84b855a8c8?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Toronto, Vancouver | — |
 | ↳ |  | [Staff Engineer, SoC RTL Design](https://jobs.nonlinearproject.com/jobs/b0167062-4c8b-4b6c-a02b-78f624594be9?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Toronto | — |
 | ↳ |  | [Staff Engineer, Thermal Design](https://jobs.nonlinearproject.com/jobs/4f455997-75ef-487b-a7e7-4e4e7e507985?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Toronto | — |
-| **[Tiny Health](https://jobs.nonlinearproject.com/companies/tiny-health?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs)** | Series B · $33M, Sep 2026 | [AI Engineer](https://jobs.nonlinearproject.com/jobs/5de3b59a-ff4d-4591-806c-ca5d668f586f?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Canada | — |
-| ↳ |  | [Microbiome Data Scientist](https://jobs.nonlinearproject.com/jobs/0d0ec082-4e7d-42f8-9c60-f77e8f7fee73?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Canada | — |
-| ↳ |  | [Microbiome Data Scientist (Full-time Contractor)](https://jobs.nonlinearproject.com/jobs/7c7ce8e4-9053-4b4d-a3e6-64e8bc19a1cc?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Canada | — |
 
 ## Also hiring engineers in Canada
 
 | Company | Raise | Role | Location | Salary |
 | --- | --- | --- | --- | --- |
+| **[Tiny Health](https://jobs.nonlinearproject.com/companies/tiny-health?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs)** | Series B · $33M, Sep 2026 | [AI Engineer](https://jobs.nonlinearproject.com/jobs/5de3b59a-ff4d-4591-806c-ca5d668f586f?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Canada | — |
+| ↳ |  | [Microbiome Data Scientist](https://jobs.nonlinearproject.com/jobs/0d0ec082-4e7d-42f8-9c60-f77e8f7fee73?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Canada | — |
+| ↳ |  | [Microbiome Data Scientist (Full-time Contractor)](https://jobs.nonlinearproject.com/jobs/7c7ce8e4-9053-4b4d-a3e6-64e8bc19a1cc?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Canada | — |
 | **[Kairos Power](https://jobs.nonlinearproject.com/companies/kairos-power?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs)** | Strategic, Sep 2026 | [IT Security Analyst](https://jobs.nonlinearproject.com/jobs/cd7b89c3-7f03-4437-b6f5-327cc077f0a5?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Remote (Canada) | — |
 | ↳ |  | [Platform Automation and Infrastructure Engineer](https://jobs.nonlinearproject.com/jobs/796f554a-f6c5-45e4-9b47-1230d34b9f87?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Remote (Canada) | — |
 | ↳ |  | [Senior Engineer, Platform Security and Reliability](https://jobs.nonlinearproject.com/jobs/b31b0a51-1efe-4bfd-912c-f8917999ad3d?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Remote (Canada) | — |
@@ -342,6 +342,7 @@ Most job lists tell you who's hiring. This one also tells you **who just raised*
 | **[Valence](https://jobs.nonlinearproject.com/companies/valence?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs)** | Series B · $50M, Sep 2025 | [Senior Product Engineer](https://jobs.nonlinearproject.com/jobs/a27a7b99-616f-4446-b037-35a657c8177e?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Toronto | — |
 | ↳ |  | [Staff Software Engineer, Applied AI](https://jobs.nonlinearproject.com/jobs/241625e5-968f-4872-a80f-30866a085fc9?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Toronto | — |
 | ↳ |  | [Staff Software Engineer, Platform](https://jobs.nonlinearproject.com/jobs/6b6b11d1-23a2-4be0-850b-28b7fc80d382?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Toronto | — |
+| **[Mimica](https://jobs.nonlinearproject.com/companies/mimica?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs)** | Series B · $26.2M, Sep 2025 | [Senior/Lead AI Engineer - Remote (Canada, EST)](https://jobs.nonlinearproject.com/jobs/8939400b-5a74-4968-b591-491cbc53c59d?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Waterloo Region, Toronto, Montreal | — |
 | **[Keplar](https://jobs.nonlinearproject.com/companies/keplar?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs)** | Seed · $3.4M, Sep 2025 | [Founding Engineer](https://jobs.nonlinearproject.com/jobs/fb4de6a2-03a7-4c91-88a8-24e5dbf974ef?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Toronto, Waterloo Region | — |
 | **[Perplexity](https://jobs.nonlinearproject.com/companies/perplexity?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs)** | $200M, Sep 2025 | [Member of Technical Staff (Software Engineer, API Platform)](https://jobs.nonlinearproject.com/jobs/cef0f66d-6df8-4924-92a3-4fbdccc7ca13?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Toronto | $220K - $405K |
 | ↳ |  | [Member of Technical Staff (Software Engineer, Enterprise Trust & Governance)](https://jobs.nonlinearproject.com/jobs/7ccd8dfa-3b7d-4ff4-856a-be52edcec3bb?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Toronto | $220K - $405K |
@@ -456,6 +457,10 @@ Most job lists tell you who's hiring. This one also tells you **who just raised*
 | ↳ |  | [Staff, Security Engineer](https://jobs.nonlinearproject.com/jobs/f5a05efe-ef9d-450f-a6b2-23efe4cb42e9?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Ottawa | — |
 | **[Highbeam](https://jobs.nonlinearproject.com/companies/highbeam?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs)** | — | [Software Engineer](https://jobs.nonlinearproject.com/jobs/1be4c43d-5120-491e-8205-87f19d184162?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Toronto | $200K - $275K |
 | **[Locus Robotics](https://jobs.nonlinearproject.com/companies/locus-robotics?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs)** | Series G | [Lead, Robotics Software Engineer](https://jobs.nonlinearproject.com/jobs/4c13bca4-8968-44d5-ab01-b5a80f15cb7c?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Vancouver | — |
+| **[Micromart](https://jobs.nonlinearproject.com/companies/micromart?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs)** | — | [Product Engineer, Frontend](https://jobs.nonlinearproject.com/jobs/3afee27c-5044-42b9-9f15-55f27638d31f?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Toronto | — |
+| ↳ |  | [Senior Software Engineer, Backend Systems](https://jobs.nonlinearproject.com/jobs/e1bc6f07-b9f1-4fc7-9355-714a23bbcb61?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Toronto | — |
+| ↳ |  | [Software Engineer, Backend – Edge Systems](https://jobs.nonlinearproject.com/jobs/6420af37-f0d5-49be-ad5d-d3db4a379383?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Toronto | — |
+| ↳ |  | [Software Engineer, Backend Systems](https://jobs.nonlinearproject.com/jobs/330784e0-59fb-44b1-85ff-af68bfe8976f?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Toronto | — |
 | **[Mycroft](https://jobs.nonlinearproject.com/companies/mycroft?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs)** | — | [Software Engineer](https://jobs.nonlinearproject.com/jobs/6ba080c8-aaed-45bd-bfd0-1b587f32d506?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Toronto | — |
 | **[PolicyMe](https://jobs.nonlinearproject.com/companies/policyme?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs)** | — | [Senior Software Engineer (Remote)](https://jobs.nonlinearproject.com/jobs/9d6452bc-988a-43f9-a254-41f30cf75c4a?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Canada | — |
 | ↳ |  | [Software Engineer (Remote)](https://jobs.nonlinearproject.com/jobs/1acf7125-4901-4143-b7f1-27082211d816?utm_source=github&utm_medium=readme&utm_campaign=canada-startup-jobs) | Canada | — |
